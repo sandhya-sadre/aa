@@ -7,7 +7,7 @@ on:
 
 jobs:
   run-on-main:
-    if: github.ref == 'refs/heads/main'
+    if: github.ref == 'refs/heads/abc'
     runs-on: ubuntu-latest
 
     steps:
